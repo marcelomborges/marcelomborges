@@ -65,23 +65,26 @@ Software engineer at [**@wassamara-dev**](https://github.com/wassamara-dev), bui
 
 <p align="center"><sub>Hover icons for tooltips · click to open docs</sub></p>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&animation=twinkling&color=0:0f1419,100:1a2744&height=36&section=header&text=Featured%20Projects&fontSize=20&fontColor=79c0ff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&animation=twinkling&color=0:0f1419,100:1a2744&height=36&section=header&text=In%20practice&fontSize=20&fontColor=79c0ff" width="100%"/>
+
+<p align="center">Financial software, from the API contract to the dashboard that shows it is still healthy.</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="230" title="Financial and enterprise APIs"><b>Integrations</b><br/><sub>C# and .NET APIs between financial and enterprise systems. Contracts stay explicit, and failures stay on the record for the next person to follow.</sub></td>
+    <td align="center" width="230" title="AWS, containers, and telemetry"><b>Production</b><br/><sub>Docker on AWS, watched with OpenTelemetry, Grafana, and Elastic. Latency, errors, and the path of a request stay visible while the system is live.</sub></td>
+    <td align="center" width="230" title="CI/CD and automation"><b>Delivery</b><br/><sub>GitHub Actions, GitLab, and Jenkins. Builds, deploys, and the small automations that keep the next release routine.</sub></td>
+  </tr>
+</table>
 
 <p align="center">
-  <a href="https://github.com/marcelomborges/vue-development" title="Open vue-development repository">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=marcelomborges&repo=vue-development&hide_border=true&bg_color=0d1117&title_color=79c0ff&text_color=8b949e&icon_color=388bfd" alt="vue-development"/>
-  </a>
+  <img src="https://img.shields.io/badge/Backend-C%23%20%C2%B7%20.NET-1a2744?style=flat-square&labelColor=0f1419&color=132036" alt="Backend: C# and .NET"/>
+  <img src="https://img.shields.io/badge/Cloud-AWS%20%C2%B7%20Docker-1a2744?style=flat-square&labelColor=0f1419&color=132036" alt="Cloud: AWS and Docker"/>
+  <img src="https://img.shields.io/badge/Domain-Financial%20integrations-1a2744?style=flat-square&labelColor=0f1419&color=132036" alt="Domain: financial integrations"/>
+  <img src="https://img.shields.io/badge/Open%20to-Backend%20%C2%B7%20Platform-1a2744?style=flat-square&labelColor=0f1419&color=132036" alt="Open to backend and platform roles"/>
 </p>
-
-<p align="center"><sub>More projects coming soon.</sub></p>
 
 <img src="https://capsule-render.vercel.app/api?type=wave&color=0:0d1117,100:132036&height=40&section=footer&animation=twinkling" width="100%"/>
-
-<img src="https://capsule-render.vercel.app/api?type=soft&animation=twinkling&color=0:0f1419,100:1a2744&height=36&section=header&text=Activity&fontSize=20&fontColor=79c0ff" width="100%"/>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=marcelomborges&bg_color=0d1117&color=1f6feb&line=388bfd&point=58a6ff&area=true&hide_border=true" alt="Contribution graph"/>
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=soft&animation=twinkling&color=0:0f1419,100:1a2744&height=36&section=header&text=Connect&fontSize=20&fontColor=79c0ff" width="100%"/>
 
